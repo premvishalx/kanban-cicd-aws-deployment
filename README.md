@@ -71,3 +71,8 @@ export default defineConfig([
   },
 ])
 ```
+
+
+## CI/CD Automation
+
+GitHub push events are configured to trigger the Jenkins CI/CD pipeline automatically.
